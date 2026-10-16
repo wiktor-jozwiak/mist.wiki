@@ -1,0 +1,1 @@
+Mist is not affiliated with Apple. GPL-3.0-only. [Repository](https://github.com/wiktor-jozwiak/mist) · [Issues](https://github.com/wiktor-jozwiak/mist/issues) · [Discussions](https://github.com/wiktor-jozwiak/mist/discussions)
